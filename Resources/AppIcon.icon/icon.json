@@ -1,0 +1,81 @@
+{
+  "color-space-for-untagged-svg-colors" : "display-p3",
+  "fill-specializations" : [
+    {
+      "value" : {
+        "linear-gradient" : [
+          "srgb:0.08627,0.62745,0.52157,1.00000",
+          "srgb:0.12157,0.34902,0.74510,1.00000"
+        ],
+        "orientation" : {
+          "start" : {
+            "x" : 0.2,
+            "y" : 0
+          },
+          "stop" : {
+            "x" : 0.8,
+            "y" : 0.9
+          }
+        }
+      }
+    },
+    {
+      "appearance" : "dark",
+      "value" : {
+        "solid" : "srgb:0.03137,0.11765,0.17255,1.00000"
+      }
+    }
+  ],
+  "groups" : [
+    {
+      "blur-material" : 0.2,
+      "layers" : [
+        {
+          "blend-mode" : "normal",
+          "glass" : true,
+          "hidden" : false,
+          "image-name" : "foreground.png",
+          "name" : "mic-bubble",
+          "position" : {
+            "scale" : 0.58,
+            "translation-in-points" : [
+              0,
+              -28
+            ]
+          }
+        },
+        {
+          "blend-mode" : "soft-light",
+          "glass" : true,
+          "hidden" : false,
+          "image-name" : "sparkles.png",
+          "name" : "sparkles",
+          "opacity" : 0.84,
+          "position" : {
+            "scale" : 0.64,
+            "translation-in-points" : [
+              0,
+              -8
+            ]
+          }
+        }
+      ],
+      "name" : "Foreground",
+      "shadow" : {
+        "kind" : "layer-color",
+        "opacity" : 0.44
+      },
+      "specular" : true,
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.32
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : "shared"
+  }
+}
